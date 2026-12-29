@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>數位惜食服務的消費決策與資訊設計</title>
+<meta name="description" content="以臺灣超商及跨平台案例為例，探討消費者如何決定是否前往購買惜食商品，以及資訊設計可以如何協助這項決定。">
+<meta name="theme-color" content="#f6f6f6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 首頁 -->
+<main id="home">
+  <header class="hero wrap">
+    <h1>數位惜食服務的<br>消費決策與資訊設計：<small>以臺灣超商及跨平台案例為例</small></h1>
+    <div class="hero-text">
+      <p>臺灣兩大超商以折扣出售接近效期的鮮食，並在手機 App 提供各門市的品項與數量查詢，但不提供保留服務。消費者查到有貨後前往門市，到店時商品仍可能已經賣完。</p>
+      <p>本研究探討消費者如何決定是否前往購買，以及資訊設計可以如何協助這項決定。</p>
+      <a class="textlink" href="#about" data-room="about">研究問題、名詞釋義與研究限制</a>
+    </div>
+  </header>
+
+  <section class="doors-band" aria-labelledby="doors-title">
+    <div class="wrap">
+      <h2 id="doors-title">五個研究階段</h2>
+      <p class="hint">點選任一階段看細節，看完可以隨時回到這裡。</p>
+      <nav class="doors" aria-label="研究階段">
+        <svg class="flow" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50L24.5 0V100Z"/><path class="b" d="M24.5 0L52 50L24.5 100Z"/><path class="c" d="M52 50L79.5 0V100Z"/><path class="d" d="M79.5 0L100 50L79.5 100Z"/></svg>
+        <a class="door" href="#1" data-room="1">
+          <span class="door-top"><b>1</b><i>發散</i></span>
+          <strong>社群內容分析</strong>
+          <span class="door-q">消費者為什麼買、遇到什麼阻礙</span>
+          <span class="door-n"><b>6,688</b> 則訊息</span>
+        </a>
+        <a class="door" href="#2" data-room="2">
+          <span class="door-top"><b>2</b><i>發散</i></span>
+          <strong>跨平台案例比較</strong>
+          <span class="door-q">不同服務如何處理同樣的問題</span>
+          <span class="door-n"><b>5</b> 個服務</span>
+        </a>
+        <a class="door" href="#3" data-room="3">
+          <span class="door-top"><b>3</b><i>收斂</i></span>
+          <strong>設計轉譯</strong>
+          <span class="door-q">出發前需要哪些資訊</span>
+          <span class="door-n"><b>4</b> 項原則</span>
+        </a>
+        <p class="focus"><b>聚焦<br>「白跑一趟」</b>現有地圖上就能調整</p>
+        <a class="door plan" href="#4" data-room="4">
+          <span class="door-top"><b>4</b><i>發散</i></span>
+          <strong>前期問卷</strong>
+          <span class="door-q">哪些因素影響是否出發</span>
+          <span class="door-n"><b>6</b> 個因素</span>
+          <em>尚未施測</em>
+        </a>
+        <a class="door plan" href="#5" data-room="5">
+          <span class="door-top"><b>5</b><i>收斂</i></span>
+          <strong>介面實驗</strong>
+          <span class="door-q">改變庫存說明會不會影響判斷</span>
+          <span class="door-n"><b>6</b> 種畫面</span>
+          <em>尚未施測</em>
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="wrap why" aria-labelledby="why-title">
+    <h2 id="why-title">為什麼規劃這些研究步驟</h2>
+    <svg class="diamond" viewBox="0 0 555 142" role="img" aria-label="社群分析與案例比較是發散，設計轉譯收斂到四項原則並聚焦白跑一趟；前期問卷再發散到六個因素，介面實驗收斂到兩個因子。">
+      <path d="M8 62L195 18V106Z" fill="#fff"/><path d="M195 18L305 62L195 106Z" fill="#dfe6d3"/>
+      <path d="M305 62L430 20V104Z" fill="#fff" stroke="#edc967" stroke-dasharray="4 3"/><path d="M430 20L547 62L430 104Z" fill="#fff4d6" stroke="#edc967" stroke-dasharray="4 3"/>
+      <g stroke="#999" stroke-width=".6" stroke-dasharray="2 2"><path d="M8 66V113M305 66V113M547 66V113"/></g>
+      <circle cx="8" cy="62" r="4" fill="#87a882"/><circle cx="305" cy="62" r="4" fill="#87a882"/><circle cx="547" cy="62" r="4" fill="#edc967"/>
+      <g class="d1" text-anchor="middle"><text x="120" y="11">發散</text><text x="240" y="11">收斂</text><text x="376" y="11">發散</text><text x="484" y="11">收斂</text><text x="148" y="50">1 社群內容分析</text><text x="148" y="76">2 跨平台案例比較</text><text x="233" y="53">3 設計轉譯</text><text x="394" y="60">4 前期問卷</text><text x="467" y="53">5 介面實驗</text><text x="4" y="124" text-anchor="start">起點</text><text x="305" y="124">聚焦「白跑一趟」</text><text x="551" y="124" text-anchor="end">修正設計原則</text></g>
+      <g class="d2" text-anchor="middle"><text x="148" y="61">6,688 則訊息</text><text x="148" y="87">5 個服務</text><text x="233" y="66">4 種擔心</text><text x="233" y="78">4 項原則</text><text x="394" y="73">6 個因素</text><text x="467" y="66">2 個因子</text><text x="467" y="78">6 種畫面</text><text x="4" y="137" text-anchor="start">消費者如何決定要不要去買</text><text x="305" y="137">現有地圖上就能調整</text><text x="551" y="137" text-anchor="end">哪種說明有幫助</text></g>
+    </svg>
+    <p>前三個階段先從公開留言與不同服務廣泛蒐集，再整理成四種擔心與四項設計原則。後續研究只處理其中的「白跑一趟」，因為超商不提供保留，但庫存資訊的說明可以直接在現有地圖上調整。</p>
+  </section>
+
+  <footer class="foot wrap">
+    <p>曾柏瑄　國立清華大學藝術與設計學系　碩士班課程《研究方法》　2026 年 12 月</p>
+  </footer>
+</main>
+
+<!-- 房間共用的上方列 -->
+<div class="bar" id="bar" hidden>
+  <div class="wrap">
+    <button class="exit" type="button" data-exit><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>回首頁</button>
+    <div class="steps" id="steps" role="group" aria-label="切換階段"></div>
+  </div>
+</div>
+
+<!-- 1 社群內容分析 -->
+<article class="room" id="room-1" hidden>
+  <header class="room-head"><div class="wrap"><span class="num">1</span><div><h1 tabindex="-1">社群內容分析</h1><p>從 Threads、Dcard、PTT 各選 10 個公開討論串，看消費者自己談到哪些購買動機、阻礙與庫存資訊經驗。</p></div></div></header>
+  <div class="wrap">
+    <section>
+      <h2>30 個討論串</h2>
+      <ul class="stats"><li><b>30</b>個討論串</li><li><b>7,141</b>則登錄訊息</li><li><b>6,688</b>則納入分析</li><li><b>764</b>則提到四個議題</li></ul>
+      <p>選一個議題，看它出現在哪些討論串。點圓圈可以看該串的內容。</p>
+      <div class="seg" id="mapTopic" role="group" aria-label="選擇議題"></div>
+      <div class="threads" id="threads"></div>
+      <div class="thread-info" id="threadInfo" aria-live="polite"></div>
+      <p class="note">淺色圓圈的面積代表該串納入的訊息則數，深色圓圈代表提到所選議題的則數。每個平台依發表時間排列。最長的一串在 Threads，占全部訊息的 33.4%。</p>
+    </section>
+
+    <section>
+      <h2>四個議題</h2>
+      <p>這四個議題通過人工檢核，因此列出則數。</p>
+      <div class="md">
+        <div class="pick" id="topicPick" role="group" aria-label="選擇議題"></div>
+        <div class="card topic" id="topicCard" aria-live="polite"></div>
+      </div>
+      <p class="note">四個議題的計算方式不同，則數不能互相比大小，也不代表消費者重視的程度。各平台選到的討論主題不同，所以平台之間的差異不等於使用者的差異。</p>
+    </section>
+
+    <section>
+      <h2>價格、方便與樂趣</h2>
+      <p>這三個議題沒有通過檢核，因此只列出說法，不列則數。</p>
+      <div class="three">
+        <div class="card"><h3>價格</h3><p>有人購買只是為了省錢，也有人認為打折後仍然太貴。</p><blockquote>沒有，單純就是省錢，但有的是真的不錯吃😂<small>Threads</small></blockquote><blockquote>抱歉 打七折我也買不起了<small>Threads</small></blockquote></div>
+        <div class="card"><h3>方便</h3><p>有人買來當隔天的早餐，認為方便又省錢。</p></div>
+        <div class="card"><h3>樂趣</h3><p>有人把買到想吃又打折的商品形容為幸運，也有人收集折扣貼紙，因為找到同好而開心。</p><blockquote>友善時光跟開盲盒一樣，有時候甚至被買光了 花小錢能吃也能玩 賺爛<small>Threads</small></blockquote></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>庫存地圖的使用經驗</h2>
+      <p>共有 150 則談到庫存地圖或 App 的使用經驗，分布在 14 個討論串。</p>
+      <div class="exp" id="exp"></div>
+      <h3 class="sub">App 與現場怎麼不一致</h3>
+      <p>共有 85 則提到落差，多數是「顯示有，現場沒有」。這種落差會讓人白跑一趟；相反的情形則是錯過了也不知道，因此也可能較少被說出來。</p>
+      <div class="dots" id="dots"></div>
+      <p class="note">一個圓點代表一則留言，同一則可同時計入多項。這 150 則中有 53 則來自一篇以撲空為題的 PTT 文章，遇過問題的人也較可能參與討論，因此不能據此推估 App 的準確率。</p>
+    </section>
+
+    <section>
+      <h2>為什麼顯示有貨卻找不到</h2>
+      <p>留言者提出的解釋不只一種。同樣的情況，有人理解為系統延遲，也有人懷疑店員刻意隱藏。</p>
+      <ul class="reasons">
+        <li><b>剛賣出</b>系統還沒有反映</li><li><b>刷錯商品</b>兩種效期都刷成同一種</li><li><b>帳面有誤</b>進貨短少沒發現，或結帳漏刷</li><li><b>熟客預留</b>門市先替熟客保留</li>
+        <li><b>提早下架</b>時間還沒到就收掉</li><li><b>收到櫃檯</b>店員先把商品收起來</li><li><b>在別人手上</b>其他顧客還沒結帳</li><li><b>沒有貼標</b>現場不易辨認是否打折</li>
+      </ul>
+      <p class="note">以上都是留言者的推測或個人經驗，本研究沒有向門市查證。</p>
+      <h3 class="sub">對更新頻率的說法也不一致</h3>
+      <div class="three">
+        <blockquote>711的i珍食地圖是即時的，消費後很快就會看到數量減少，<small>PTT</small></blockquote>
+        <blockquote>7-11 5分鐘更一次 全家半小時更一次<small>PTT</small></blockquote>
+        <blockquote>應該是1-2小時更新一次，……<small>Dcard</small></blockquote>
+      </div>
+    </section>
+
+    <section>
+      <h2>買不到之後怎麼做</h2>
+      <p>留言中出現五種做法。點選看留言怎麼說。</p>
+      <div class="md">
+        <div class="pick" id="actPick" role="group" aria-label="選擇做法"></div>
+        <div class="card" id="actCard" aria-live="polite"></div>
+      </div>
+      <p class="note">行動結果沒有通過檢核，因此只說明出現過哪些做法，不列則數。</p>
+    </section>
+
+    <section id="wallSec">
+      <h2>留言原句</h2>
+      <div class="filters">
+        <div class="seg" id="wallTopic" role="group" aria-label="選擇議題"></div>
+        <div class="seg" id="wallPlat" role="group" aria-label="選擇平台"></div>
+      </div>
+      <div class="wall-bar"><p id="wallCount" aria-live="polite"></p><button type="button" class="ghost" id="wallMore">換一批</button></div>
+      <ul class="voices" id="voices"></ul>
+      <p class="note">由研究資料中選出的留言原句，已移除帳號與樓層編號。這些是留言者的個人經驗或推測，沒有向門市查證。</p>
+    </section>
+
+    <section>
+      <h2>這些發現對設計的意義</h2>
+      <ul class="pairs">
+        <li><p>部分消費者要找的是特定商品</p><p>清楚標示商品名稱，並提供相近商品</p></li>
+        <li><p>消費者依品項、季節與門市判斷品質</p><p>標示到期時間與商品類別，讓消費者依自己的標準判斷</p></li>
+        <li><p>對更新頻率的理解不一致</p><p>在庫存數量旁說明何時更新、有多可靠</p></li>
+        <li><p>多數落差是顯示有貨、現場沒有</p><p>說明數量會變動，並把剩餘數量與前往時間放在一起</p></li>
+        <li><p>撲空後不清楚原因，容易歸咎於店員或系統</p><p>出發前就說明數量可能與現場不同，並列出其他有貨的門市</p></li>
+        <li><p>減少浪費有時用來回應羞恥感</p><p>這是對惜食的看法，不是出發前需要的資訊，因此不列入設計原則</p></li>
+      </ul>
+    </section>
+
+    <details>
+      <summary>資料怎麼來、怎麼檢核</summary>
+      <p>原始貼文日期介於 2020 年 6 月至 2026 年 11 月。登錄 7,141 則，排除與惜食無關等內容後，納入 6,688 則：Threads 3,922 則、Dcard 1,599 則、PTT 1,167 則。Threads 有 8 串因平台未顯示全部回覆，只取得部分內容。</p>
+      <p>由生成式 AI（Claude）依編碼簿編碼，再由研究者在看不到 AI 結果的情況下，另外編 150 則進行檢核。八個正式檢核的欄位中，商品偏好、減少浪費、品質與效期、撲空與資訊落差四項達到標準。</p>
+      <p>庫存地圖的使用經驗與落差方向在第一輪檢核達到標準，但部分短回覆沒有逐則讀過，則數可能偏少。</p>
+    </details>
+  </div>
+  <div class="room-foot"></div>
+</article>
+
+<!-- 2 跨平台案例比較 -->
+<article class="room" id="room-2" hidden>
+  <header class="room-head"><div class="wrap"><span class="num">2</span><div><h1 tabindex="-1">跨平台案例比較</h1><p>比較不同惜食服務的公開規則，看它們如何處理商品內容、買不買得到、時間、價格與取消。</p></div></div></header>
+  <div class="wrap">
+    <section>
+      <h2>每種服務都留下不同的不確定</h2>
+      <div class="matrix" role="table" aria-label="服務類型與保留的不確定性">
+        <div role="row"><span role="columnheader"></span><span role="columnheader">看得到商品內容</span><span role="columnheader">看不到商品內容</span></div>
+        <div role="row"><span role="rowheader">不能預訂</span><div role="cell" class="on"><b>全家、7-ELEVEN</b>不確定買不買得到</div><div role="cell">本研究的案例中沒有</div></div>
+        <div role="row"><span role="rowheader">可以預訂<br>或先購買</span><div role="cell"><b>Flashfood</b>補充案例</div><div role="cell" class="on"><b>Too Good To Go、飛比惜食</b>不確定會拿到什麼</div></div>
+      </div>
+    </section>
+    <section>
+      <h2>五個面向的比較</h2>
+      <div class="md">
+        <div class="seg" id="aspect" role="group" aria-label="選擇比較面向"></div>
+        <div><p id="aspectQ" class="aspect-q" aria-live="polite"></p>
+        <div class="cases" id="cases"></div></div>
+      </div>
+      <p class="note">依 2026 年 12 月 23 日至 26 日查閱的公開網頁、條款與報導整理。「未查到」表示讀到的來源沒有說明，不代表服務沒有提供。條款不一定反映實際執行，這裡只比較規則，不評價優劣。</p>
+    </section>
+    <section>
+      <h2>比較之後的兩個發現</h2>
+      <div class="two">
+        <div class="card"><h3>差別在於什麼時候知道買不到</h3><p>預訂平台的店家仍可能取消訂單，但會通知並退款，消費者有機會在出發前知道。使用超商地圖的人，則可能到店後才發現賣完。</p></div>
+        <div class="card"><h3>有更新時間，不等於知道數字能信幾成</h3><p>兩家超商都把更新時間放在地圖頁面最下方。更新時間只表示系統何時更新，不表示架上一定有貨。</p></div>
+      </div>
+      <p class="callout">超商若要提供預訂或保留，會牽涉商品保管與門市作業。讓消費者在出發前了解「可能買不到」，則可以在現有的地圖上處理。後續研究因此只以超商地圖為對象。</p>
+    </section>
+    <details>
+      <summary>資料來源</summary>
+      <ul class="refs">
+        <li>全家便利商店：<a href="https://nevent.family.com.tw/cherishfood/">友善食光</a>、<a href="https://nevent.family.com.tw/map/">地圖趣</a></li>
+        <li>統一超商：<a href="https://www.7-11.com.tw/Company/esg/effectiveuse.aspx">能資源有效利用</a>；i珍食地圖 App 畫面（2026 年 11 月 14 日擷取）</li>
+        <li>陳詩璧（2026），<a href="https://news.tvbs.com.tw/esg/4000432">TVBS 新聞網</a>；曾彥維（2025），<a href="https://www.gvm.com.tw/article/124304">遠見雜誌</a></li>
+        <li>Too Good To Go（2024），<a href="https://static.toogoodtogo.com/general-terms-conditions/en-us/index.html">美國版條款</a></li>
+        <li>飛比惜食（2026），<a href="https://foodbag.feebee.com.tw/home/terms">會員服務條款</a>；原 Tasteme，兩者的服務於 2026 年整併</li>
+        <li>Flashfood（2024），<a href="https://flashfood.com/terms">Terms of use</a></li>
+      </ul>
+    </details>
+  </div>
+  <div class="room-foot"></div>
+</article>
+
+<!-- 3 設計轉譯 -->
+<article class="room" id="room-3" hidden>
+  <header class="room-head"><div class="wrap"><span class="num">3</span><div><h1 tabindex="-1">設計轉譯</h1><p>把消費者的需求和服務的做法放在一起對照，整理成出發前需要的資訊，以及這些資訊該怎麼安排。</p></div></div></header>
+  <div class="wrap">
+    <section>
+      <h2>出發前的四種擔心</h2>
+      <p>點選一種擔心，看它對應哪些資訊、怎麼安排，以及依據是什麼。</p>
+      <div class="md">
+        <div class="worries" id="worries" role="group" aria-label="選擇一種擔心"></div>
+        <div class="principle" id="principle" aria-live="polite"></div>
+      </div>
+      <p class="note">四種擔心參考「知覺風險」的概念，由本研究整理，不是留言者自己的分類。則數只表示這個議題在資料中出現的情形，不代表原則的重要程度。</p>
+    </section>
+    <section>
+      <h2>四項原則的共同做法</h2>
+      <div class="two">
+        <div class="card"><h3>集中在同一個畫面</h3><p>四種擔心都發生在決定要不要出發之前，所以需要的資訊放在同一個畫面，再依擔心的種類分組。</p></div>
+        <div class="card"><h3>輔助資訊放在下方</h3><p>相近商品與其他有貨的門市可以當作備案。到店後沒有找到商品時，也能再查看。</p></div>
+      </div>
+      <p class="note">本研究只提出原則，不提供完整的介面設計。研究也沒有逐項檢查現有地圖是否已提供這些資訊，因此不表示現有服務沒有做到。原則的效果仍待驗證。</p>
+    </section>
+  </div>
+  <div class="room-foot"></div>
+</article>
+
+<!-- 4 前期問卷 -->
+<article class="room plan" id="room-4" hidden>
+  <header class="room-head"><div class="wrap"><span class="num">4</span><div><h1 tabindex="-1">前期問卷</h1><p>詢問近三個月內查看過超商惜食地圖的人，了解他們如何判斷地圖上的資訊，用以調整介面實驗。</p><p class="status">尚未施測</p></div></div></header>
+  <div class="wrap">
+    <section>
+      <h2>問卷問什麼</h2>
+      <p>共 14 題，依照出發前的過程安排。點選一個階段看題目。</p>
+      <div class="md">
+        <div class="path" id="path" role="group" aria-label="選擇問卷的部分"></div>
+        <div class="questions" id="questions" aria-live="polite"></div>
+      </div>
+      <p class="note">這裡只展示題目，不收集回答。另有兩題背景題：年齡層與購買頻率。</p>
+    </section>
+    <section>
+      <h2>結果怎麼用</h2>
+      <p>影響出發的因素很多，介面實驗無法全部測試。問卷先比較六個因素的影響程度，確認剩餘數量是否真的影響出發，再決定實驗情境怎麼設定。</p>
+      <p class="callout">問卷只問超商地圖，不問福袋等先預訂的服務，因為後續的介面實驗也只以超商地圖為對象。</p>
+    </section>
+  </div>
+  <div class="room-foot"></div>
+</article>
+
+<!-- 5 介面實驗 -->
+<article class="room plan" id="room-5" hidden>
+  <header class="room-head"><div class="wrap"><span class="num">5</span><div><h1 tabindex="-1">介面實驗</h1><p>沿用超商現行地圖的版面，以三種庫存說明搭配兩種剩餘數量，組成 3 × 2 共六種畫面，比較消費者的判斷有何不同。</p><p class="status">尚未施測</p></div></div></header>
+  <div class="wrap">
+    <section>
+      <h2>六種畫面</h2>
+      <p>切換說明方式與剩餘數量，看畫面哪裡不同。</p>
+      <div class="lab">
+        <div class="lab-controls">
+          <h3>庫存資訊的說明</h3>
+          <div class="seg col" id="level" role="group" aria-label="庫存資訊的說明"></div>
+          <h3>剩餘數量</h3>
+          <div class="seg" id="qty" role="group" aria-label="剩餘數量"></div>
+          <p class="note">正式實驗中，每個人只看一種說明，並分別看到 2 件與 8 件兩種情況。</p>
+        </div>
+        <figure class="phone-wrap">
+          <div class="phone" id="phone" aria-live="polite"></div>
+          <figcaption>示意畫面，只呈現實驗要比較的差異。時間、數量與回報人數都是模擬資料。</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section>
+      <h2>實驗假設</h2>
+      <p>點選假設，看它比較的是哪幾種畫面。</p>
+      <div class="hypo">
+        <div class="hypo-list" id="hypo" role="group" aria-label="選擇假設"></div>
+        <div>
+          <div class="grid32" id="grid32"></div>
+          <p class="note" id="hypoNote" aria-live="polite"></p>
+        </div>
+      </div>
+      <p class="note">資訊信任與是否出發不預設方向，只觀察差異。</p>
+    </section>
+    <section>
+      <h2>測量什麼</h2>
+      <ul class="tags"><li>知覺撲空風險</li><li>決策信心</li><li>資訊信任</li><li>是否出發</li><li>到店意願</li><li>未來使用意願</li></ul>
+      <p>實驗結果會用來修正「白跑一趟」這項原則。它檢驗的是最小程度的改動有沒有作用，不是四項原則合在一起的效果。</p>
+    </section>
+  </div>
+  <div class="room-foot"></div>
+</article>
+
+<!-- 關於研究 -->
+<article class="room" id="room-about" hidden>
+  <header class="room-head"><div class="wrap"><div><h1 tabindex="-1">關於這項研究</h1><p>研究問題、名詞釋義、研究限制與生成式 AI 的使用。</p></div></div></header>
+  <div class="wrap">
+    <section>
+      <h2>研究背景</h2>
+      <p>2022 年，全球約有 10.5 億公噸食物被浪費，其中約 12% 來自零售端（<a href="https://wedocs.unep.org/handle/20.500.11822/45230">United Nations Environment Programme, 2024</a>）。全家的「友善食光」與 7-ELEVEN 的「i珍食」以折扣出售接近效期的鮮食，消費者可以先用 App 查看附近門市還有哪些、剩下幾件，再決定要不要前往。</p>
+    </section>
+    <section>
+      <h2>研究問題</h2>
+      <ol class="rq">
+        <li><b>RQ1</b><span>臺灣超商惜食的社群討論中，出現哪些購買動機、阻礙與庫存資訊經驗？遇到阻礙時，消費者如何因應？<em>已完成</em></span></li>
+        <li><b>RQ2</b><span>不同的數位惜食服務，如何處理商品內容、可得性、時間成本、價值判斷與異常情況？<em>已完成</em></span></li>
+        <li><b>RQ3</b><span>根據 RQ1 與 RQ2 的發現，可以提出哪些支持出發決策的資訊設計原則？<em>已提出原則</em></span></li>
+        <li><b>RQ4</b><span>在不同的剩餘數量下，庫存資訊的揭露程度對消費者的資訊信任、知覺撲空風險與出發決策有何影響？<em class="todo">僅提出研究設計</em></span></li>
+      </ol>
+    </section>
+    <section>
+      <h2>名詞釋義</h2>
+      <dl class="terms">
+        <div><dt>數位惜食服務</dt><dd>透過手機 App 或網站，讓消費者查詢、預訂或購買接近效期或剩餘食品的服務。</dd></div>
+        <div><dt>消費決策</dt><dd>消費者評估惜食商品與服務，並決定是否前往、購買或放棄的過程。</dd></div>
+        <div><dt>撲空</dt><dd>消費者依據數位資訊或既有預期前往，卻沒有買到目標商品。沒有查看 App 就到店而買不到，也屬於撲空，但不算資訊落差。</dd></div>
+        <div><dt>知覺風險</dt><dd>消費者在購買或使用服務之前，主觀上覺得可能遇到的損失。這是個人的感受，不等於問題實際發生的機率。</dd></div>
+        <div><dt>揭露程度</dt><dd>對庫存數字有多可靠，說明得多具體。揭露不等於準確。</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>研究限制</h2>
+      <ul class="plain">
+        <li>30 個討論串為目的性取樣，只能描述所選討論，不能推論全體消費者。</li>
+        <li>部分 Threads 回覆無法取得，而且訊息集中在少數長串。</li>
+        <li>人工檢核只由一位研究者進行，八個正式檢核的欄位中有四個未達標準。</li>
+        <li>研究沒有檢驗門市庫存系統的實際準確度，也沒有測量減少浪費的成效。</li>
+        <li>前期問卷與介面實驗尚未執行，設計原則的效果仍待驗證。</li>
+      </ul>
+    </section>
+    <section>
+      <h2>資料來源與生成式 AI 的使用</h2>
+      <p>社群資料只取自公開討論串。本網站引用部分留言原句，已移除帳號，也不附貼文連結。</p>
+      <p>Claude 協助社群資料編碼、文獻整理、整理留言主題與設計原則、文字撰寫與網站製作。研究題目、編碼規則的取捨與人工檢核由研究者負責。</p>
+    </section>
+    <section>
+      <h2>主要文獻</h2>
+      <ul class="refs">
+        <li>Breugelmans, E., Campo, K., &amp; Gijsbrechts, E. (2006). <a href="https://doi.org/10.1016/j.jretai.2006.05.001">Opportunities for active stock-out management in online stores</a>. <i>Journal of Retailing</i>.</li>
+        <li>Gao, F., &amp; Su, X. (2017). <a href="https://doi.org/10.1287/mnsc.2016.2473">Omnichannel retail operations with buy-online-and-pick-up-in-store</a>. <i>Management Science</i>.</li>
+        <li>Knight, B., &amp; Mitrofanov, D. (2026). <a href="https://doi.org/10.1287/mnsc.2022.01808">Disclosing low product availability</a>. <i>Management Science</i>.</li>
+        <li>Moe, W. W., &amp; Fader, P. S. (2004). <a href="https://doi.org/10.1287/mnsc.1040.0153">Dynamic conversion behavior at e-commerce sites</a>. <i>Management Science</i>.</li>
+        <li>Pandey, S., et al. (2024). <a href="https://doi.org/10.3389/fnut.2024.1371634">Consumers’ willingness to buy meat and seafood products close to the expiry date</a>. <i>Frontiers in Nutrition</i>.</li>
+        <li>Van der Bles, A. M., et al. (2020). <a href="https://doi.org/10.1073/pnas.1913678117">The effects of communicating uncertainty on public trust in facts and numbers</a>. <i>PNAS</i>.</li>
+      </ul>
+      <p class="note">完整文獻列於研究報告。</p>
+    </section>
+  </div>
+  <div class="room-foot"></div>
+</article>
+
+<noscript><style>.room{display:block!important}</style></noscript>
+<script src="script.js"></script>
+</body>
+</html>
